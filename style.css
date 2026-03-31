@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+/* --- GLOBAL STYLES --- */
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: #ffffff;
+}
+
+/* --- OVERRIDE STREAMLIT APP LOGIC --- */
+section[data-testid="stSidebar"] {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+.stApp {
+    background: transparent;
+}
+
+/* --- HEADER SECTION --- */
+.main-header {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    margin-bottom: 40px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.main-header h1 {
+    font-weight: 800;
+    font-size: 3rem;
+    background: -webkit-linear-gradient(#f8f9fa, #2575fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+}
+
+.main-header p {
+    color: #aaa;
+    font-size: 1.2rem;
+}
+
+/* --- METRIC CARDS --- */
+.metric-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.3s ease, background 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.metric-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.07);
+    border-color: rgba(37, 117, 252, 0.5);
+}
+
+.metric-label {
+    color: #888;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.metric-value {
+    color: #ffffff;
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin: 5px 0;
+}
+
+.metric-delta {
+    font-size: 0.85rem;
+    color: #63d471;
+}
+
+/* --- CHARTS CONTAINER --- */
+.chart-container {
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 25px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.chart-container h3 {
+    margin-top: 0;
+    font-weight: 700;
+    color: #f1f1f1;
+}
+
+/* --- DATAFRAME STYLING --- */
+[data-testid="stDataFrame"] {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* --- BUTTONS --- */
+.stButton>button {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 10px 25px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.stButton>button:hover {
+    box-shadow: 0 0 20px rgba(37, 117, 252, 0.6);
+    transform: scale(1.02);
+}
+
+/* --- FOOTER --- */
+.footer {
+    text-align: center;
+    padding: 50px 0 20px 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* --- FILE UPLOADER --- */
+[data-testid="stFileUploader"] {
+    background-color: rgba(255, 255, 255, 0.02);
+    border: 2px dashed rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 10px;
+}

@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/
+*.xlsx
+*.csv
+!sample_data.csv
